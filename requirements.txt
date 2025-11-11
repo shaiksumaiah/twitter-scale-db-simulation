@@ -1,0 +1,7 @@
+FastAPI 0.111.0 
+
+Pydantic 2.8.2 
+
+Starlette 0.37.2 
+
+Uvicorn 0.30.0 
